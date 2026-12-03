@@ -4,7 +4,7 @@ import time
 import datetime
 import logging
 from functools import partial
-from logging.handlers import TimedRotatingFileHandler
+from lib.LogFiles import TimedRotatingFileHandler     # safe with the forked run processes
 
 class RPCDevice:
 

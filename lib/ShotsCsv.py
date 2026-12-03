@@ -22,7 +22,7 @@ Columns:
 import datetime
 import logging
 import os
-from logging.handlers import TimedRotatingFileHandler
+from lib.LogFiles import TimedRotatingFileHandler     # safe with the forked run processes
 
 COLUMNS = ["utc", "run_id", "run_type", "series", "shot", "gps_seconds", "counter_ns",
            "pps_delta_ns", "counter_cycle", "power_rad1", "power_rad3"]

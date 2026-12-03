@@ -8,7 +8,7 @@ import threading
 import multiprocessing
 import datetime
 from functools import partial
-from logging.handlers import TimedRotatingFileHandler
+from lib.LogFiles import TimedRotatingFileHandler     # safe with the forked run processes
 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 from lib.DeviceCollection import DeviceCollection

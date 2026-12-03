@@ -4,7 +4,7 @@ import logging
 import datetime
 from dataclasses import dataclass
 from functools import partial
-from logging.handlers import TimedRotatingFileHandler
+from lib.LogFiles import TimedRotatingFileHandler     # safe with the forked run processes
 
 # Protocol (User's Manual, "General Format Overview"): command "$name data<CR>", only the first
 # 5 characters of name are used; every complete command gets one acknowledgement packet

@@ -7,7 +7,7 @@ import logging
 import paramiko
 from functools import partial
 from enum import Enum
-from logging.handlers import TimedRotatingFileHandler
+from lib.LogFiles import TimedRotatingFileHandler     # safe with the forked run processes
 from lib.DeviceCollection import DeviceCollection
 from lib.Helpers import *
 from lib.Hardware import get_profile, trigger_delay_ticks

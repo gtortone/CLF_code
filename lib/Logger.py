@@ -1,7 +1,7 @@
 
 import logging
 import datetime
-from logging.handlers import TimedRotatingFileHandler
+from lib.LogFiles import TimedRotatingFileHandler     # safe with the forked run processes
 
 class Logger:
 
