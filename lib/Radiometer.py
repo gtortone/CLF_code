@@ -4,7 +4,7 @@ import serial
 import logging
 import datetime
 from functools import partial
-from logging.handlers import TimedRotatingFileHandler
+from lib.LogFiles import TimedRotatingFileHandler     # safe with the forked run processes
 
 RADIOMETER_WAIT = 2
 

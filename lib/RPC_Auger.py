@@ -19,7 +19,7 @@ import logging
 import urllib.error
 import urllib.request
 from functools import partial
-from logging.handlers import TimedRotatingFileHandler
+from lib.LogFiles import TimedRotatingFileHandler     # safe with the forked run processes
 
 class RPCError(IOError):
     """The RPC_Auger did not answer or answered something unexpected."""
